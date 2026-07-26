@@ -49,4 +49,4 @@ To run this analysis locally on your machine:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/JanviSoni/Zomato-Data-Analysis.git](https://github.com/JanviSoni/Zomato-Data-Analysis.git)
+   git clone [https://github.com/JanviSoni55/Zomato-Data-Analysis.git](https://github.com/JanviSoni55/Zomato-Data-Analysis.git)
